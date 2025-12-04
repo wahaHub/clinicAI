@@ -1,0 +1,5 @@
+{
+  "name": "ClinicAI - AI Front Desk",
+  "description": "An AI-powered front desk agent for small clinics and hospitals handling calls, scheduling, eligibility, and billing.",
+  "requestFramePermissions": []
+}
